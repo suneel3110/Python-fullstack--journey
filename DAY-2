@@ -1,0 +1,65 @@
+                                   NUMBERS SYSTEMS
+                                          |
+                                          |
+              --------------------------------------------------------------------    
+              |                                                                  |
+       REAL NUMBERS                                                     COMPLEX NUMBERS 
+            |                                                                    |
+-----------------------                                                  ----------------
+RATIONAL            IRRATIONAL (pie,root 3)                           3+4i               4+5i
+   |  
+INTEGERS (1,2,-99,-100)
+    |
+---------------------------------
+|          |           |        |
+WHOLE    NATURAL   COMPOSITE PRIME
+  |
+ODD EVEN
+
+
+--> CO-primes: Two numbers having "1" H.C.F
+eg:                  
+                    9=1,3            28= 1,2,4,7,14 
+            factors similar is only "1"
+
+--> Twin-prime: The diff b\w two primes hac to be "2"
+ eg:               
+                     11,13      3,5
+
+
+--> perfect numbers: sum of the factors excluding same number 
+eg: 
+                      6-> factors 1,2,3,6 =1+2+3 =6
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+
+                                        DIVISIBILITY RULES
+                                       ---------------------
+     2 --> Unit digit must be even number. 
+     3 --> Sum of all digistbs must me divisible by 3.
+     4 --> Last two digits must be divisible by 4.
+     5 --> unit digit must be 0 , 5.
+     6 --> It should pass both 2 , 3 divisibility rule.
+     7 --> Unit digit must multiply with 2 , and subract that from remaining & divisible by 7.
+     8 --> Last three digits must be divisible by 8.
+     9 --> Sum of all digits must beb divisible by 9.
+    10 --> Unit digit must be " ZERO ".
+    11 --> Sum of odd digit places - Sum of even digit places =0 , multiples of 11.
+    12 --> It should pass both 3 , 4 divisibility rule.
+
+
+EXAMPLES :
+ 1. Find the 2x from 687x29 divisible by 9 !
+          =6+8+7+x+2+9+ / 9
+          = 32 + x / 9 
+          = 32 + 4 / 9
+          =36 % 9 =0
+          x = 4 
+         2 * x = 8 
+
+2. 
+
+
+                    
