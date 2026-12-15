@@ -1,0 +1,60 @@
+                                  SQL
+                                                                                  -----------------
+
+
+
+
+-> STORAGE AREAS : As part of our application we required to store some data like customer information in billing information calls --- etc. To store these we need storage areas    
+                       
+                  1. Temporary storage area 
+                  2. Permanent storge area 
+ 
+ -> Temporary storage area: The data was stored temporary 
+           eg : The data will loosed if we shutdown the memory area .
+
+-> Permanent storge area: The data was stored permanently & also known as persistent storage 
+           eg : File system , database , file warehouse--- etc .
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+File management system                        (VS)                                  DBMS
+
+
+Data  is stored in separate file                                   1. Data is stored and managed in DBMS 
+2. High data redundancy may occur                                     2. Reduce data redundancy and done normalization 
+3. Data is comparatively difficult and hard to manage                 3. Data managing was easy by DBMS tools and queries 
+4. Data cant be inherited                                             4. Data was stored seperatly and stored in individual tables and share b/w tehm by aseperatev key 
+5. Backup and recovery are generally difficult                        5. Provides a backup mechanism in DBMS 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+     
+
+-> What is DATA & FIELD & RECORDS & DATABASE 
+
+ 1 .DATA : An individual raw facts (or) figure without context 
+               eg : 101, munna , 50,0000 , ravi ---etcc.
+
+2 . FIELD : Smallest unit in data , is was determined in column .
+         eg : emp_ID , emp_salary , emp_name 
+
+3 . RECORD : Collection of a related fields (ROWS ) 
+       eg: 101, munna ,50,000
+
+4. DATABASE : Organised collection of related record stored together 
+          eg : All the multiple data , collection of multiple data 
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  
+
+-> DBMS : DBMS is a software , that allows user to create , update , delete and manage data . It does not have a relational data . 
+-> R-DBMS : R-DBMS is a software , that was created in ROWS AND COLUMNS , establish relationship b/w tables using keys .
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+-> Clinet - server - Architecture 
+
+Client : The role is to send a request to the server and receives the response from the server .
+server : The role is the take the resquest from clinet , if the request valid it process if not display invalid .
+protocol : It has a set of rules and regulation . The role is to send the request from clinet to server .
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
