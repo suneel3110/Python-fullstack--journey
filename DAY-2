@@ -52,14 +52,14 @@ eg:
 
 EXAMPLES :
  1. Find the 2x from 687x29 divisible by 9 !
-          =6+8+7+x+2+9+ / 9
+          =6+8+7+x+2+9 / 9
           = 32 + x / 9 
           = 32 + 4 / 9
           =36 % 9 =0
           x = 4 
          2 * x = 8 
 
-2. 
+
 
 
                     
