@@ -1,0 +1,55 @@
+                               REMAINDER METHOD 
+                            ---------------------------
+
+                     DIVIDEND = DIVISER * COEFFECIENT + REMAINDER 
+
+
+1 . IF a number N is divisible 899 and gets remainder 63 , when the number is divided by 29 what will be the remainder 
+             899) N (             29) 63 (
+                  -                   -  
+                 63                   5 
+                  -                   -
+           REMAINDER = 5 
+
+2 . 75 * 73 * 78 * 76 divisible by 34
+    75/34 =68 + 7 , 73/34= 68 + 6 , 78/ 34 =68 + 10 , 76 /34 = 68 +8
+        7 * 6 *10 *8=
+
+3 . IF a number N is divisible 161 and gets remainder 29 , when the number is divided by 23 what will be the remainder 
+            161) N (             23) 29 ( 1
+                  -                  23  
+                 29                   6  
+                  -                   -
+           REMAINDER = 6 
+4.   16 * 31 *47 * 29 * 121 divisible by 15 find the remainder 
+         16%15=1 , 31%15=1 , 47%15 =2 , 29%15=14 , 121%5= 1
+             1 * 1* 2* 14 *1 = 28 % 15 =13
+            REMAINDER = 13 
+-----------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+                             L.C.M & H.C.F 
+                          --------------------
+ 1 . Find the L.C.M of 15 & 20 
+                15= 3 *5 
+                20= 2 * 2 *5 
+                  = 2 *2 *3 *5 =60
+2 . Find the L.C.M of 25 & 40 
+                25 = 5 * 5
+                40 = 2 *2 * 2 *5
+                   2 *2 * 2 *5 * 5= 200
+3 Find H.C.F of the 112 , 70 
+                112 = 2 *2 *2 *2 *7 
+                 70 = 7 * 2 *5 
+                    =2 * 7 = 14
+4 . Find the L.C.M of 1/2 & 3/4 
+          =  L.C.M of numerators / H.C.F of denominators 
+          = 1 *3 / 2 , 2 *2 
+          =  1 * 3 / 2 
+          = 3 / 2
+5 . Ratio 11:6 ,  H.C.F is 4 , find the smallest vaue 
+             11 * x : 6 *x 
+             11 * 4 : 6 * 4 
+                44 : 24 
+       SMALLEST NUMBER =24 
+
