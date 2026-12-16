@@ -12,8 +12,9 @@
            REMAINDER = 5 
 
 2 . 75 * 73 * 78 * 76 divisible by 34
-    75/34 =68 + 7 , 73/34= 68 + 6 , 78/ 34 =68 + 10 , 76 /34 = 68 +8
-        7 * 6 *10 *8=
+    75/34 =68 + 7 , 73/34= 68 + 5 , 78/ 34 =68 + 10 , 76 /34 = 68 +8
+        7 * 5 *10 *8= 35 * 80 /34 =12 
+   REMAINDER = 12 
 
 3 . IF a number N is divisible 161 and gets remainder 29 , when the number is divided by 23 what will be the remainder 
             161) N (             23) 29 ( 1
