@@ -1,5 +1,5 @@
                                   SQL
-                                                                                  -----------------
+                           -----------------
 
 
 
@@ -20,7 +20,7 @@
 File management system                        (VS)                                  DBMS
 
 
-Data  is stored in separate file                                   1. Data is stored and managed in DBMS 
+1. Data  is stored in separate file                                   1. Data is stored and managed in DBMS 
 2. High data redundancy may occur                                     2. Reduce data redundancy and done normalization 
 3. Data is comparatively difficult and hard to manage                 3. Data managing was easy by DBMS tools and queries 
 4. Data cant be inherited                                             4. Data was stored seperatly and stored in individual tables and share b/w tehm by aseperatev key 
