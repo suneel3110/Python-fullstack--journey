@@ -49,6 +49,44 @@ EXAMPLE :   CREATE DATABASE PFS;
                            ravi , 13 );
 
 
+
+1. HOW TO USE ALTER IN TABLE FOR ADDING NEW COLUMN :
+   alter table table_name add column-name size;
+
+eg:alter table students add location char(20)  ;
+
+
+
+2. HOW TO ALOCATE AFTER THE PARTICULAR ROW :
+ alter table table_name add column-name size after existing table;
+
+eg: alter table students add branch char(20) after age ;
+
+
+3. HOW TO ALOCATE AT FIRST :
+  alter table table_name add column-name size fisrt;( RANK WAS USED HERE , it was a default object)
+
+eg:alter table students add comp varchar(10) first ;
+
+
+4 . HOW TO DROP A COLUMN IN A TABLE:
+    alter table table-name drop column-name ;
+
+  eg : alter table students drop age;
+
+
+
+5. HOW TO REAMANE THE EXISTING COLUMN NAME :
+    alter table table-name change existing-name new cloumn-name size ;
+
+ eg:  alter table students change comp score varchar(50);
+
+
+6. HOW TO CHANGE TABLE NAME :
+  alter table existing-name remane to new-tabel-name ;
+
+
+  eg: alter table students rename to codegnan;
 ====================================================================================================================================================================
 
  TYPES OF DATATYPES :
