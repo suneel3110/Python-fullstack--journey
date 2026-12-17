@@ -54,10 +54,10 @@ EXAMPLE :   CREATE DATABASE PFS;
  TYPES OF DATATYPES :
 
 
- NUMERICAL :INT                   STRING : CHAR  -> Any text of length n  -> particular value                          DATE & TIME 
+ NUMERICAL :INT                   STRING : CHAR  -> Any text of length n  -> particular value & length                       DATE & TIME 
            : DECIMAL                     : VARCHAR ->Any text up to n     -> no limit
                                          : ENUM  -> One value from your list -> single choice
-                                         :SET   -> Multiple values from your list -> multiple choice 
+                                         : SET   -> Multiple values from your list -> multiple choice 
 
 
 
