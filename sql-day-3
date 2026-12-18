@@ -1,0 +1,40 @@
+
+--> DML: DATA MANIPULATION LANGUAGE  :
+  =====================================
+
+                     1 . INSERT
+                     2.  UPDATE
+                     3 . DELETE
+1. INSERT :
+    eg : insert into students(student_performance, student_id,student_name,student_banch,student_adress,location)
+                          values (1,001,'munna','ai','duvvada','vsp'),
+                                   (2,002,'naveel','cse','gjwk','hyd');
+                            select * from students;
+
+
+
+2. UPDATE : first open table and set a new value and then choose the column . 
+
+  NOTE :first we have to make   " set sql_safe_upates=0; "
+  
+    eg :update students set student_banch='it' where student_id=2;
+
+3. DELETE :
+
+    eg : delete from students where student_banch='it';
+
+
+===================================================================================================================================================
+
+   DELETE        VS                  TRUNCATE             VS                          DROP 
+                              |                                    |
+Delete only records           | DELETE all the data in table.      | DELETE permanently from the table
+based on condition.           | structure remains same of the      |  and structure also removed .
+structure of table remains    | table.    
+   same                       | " TUNCATE IS FASTER IN PERFORMANCE |   " DROP IS SLOW IN PERFORMANCE "
+  " DELETE IS MODERATE IN     |
+                PERFORMANCE"  |
+
+  " ROLLBACK IS POSSIBLE "    |  " ROLLBACK IS NOTPOSSIBLE "       |     " ROLL BACK IS NOT POSSIBLE "
+===================================================================================================================================================
+
