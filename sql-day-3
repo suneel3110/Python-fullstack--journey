@@ -15,7 +15,7 @@
 
 2. UPDATE : first open table and set a new value and then choose the column . 
 
-  NOTE :first we have to make   " set sql_safe_upates=0; "
+  NOTE :first we have to make   " set sql_safe_updates=0; "
   
     eg :update students set student_banch='it' where student_id=2;
 
