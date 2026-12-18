@@ -64,7 +64,7 @@ eg: alter table students add branch char(20) after age ;
 
 
 3. HOW TO ALOCATE AT FIRST :
-  alter table table_name add column-name size fisrt;( RANK WAS USED HERE , it was a default object)
+  alter table table_name add column-name size fisrt;( RANK WAS NOT USED HERE , it was a default object)
 
 eg:alter table students add comp varchar(10) first ;
 
