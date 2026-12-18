@@ -77,7 +77,7 @@ eg:alter table students add comp varchar(10) first ;
 
 
 5. HOW TO REAMANE THE EXISTING COLUMN NAME :
-    alter table table-name change existing-name new cloumn-name size ;
+    alter table table-name change existing-name new-cloumn-name size ;
 
  eg:  alter table students change comp score varchar(50);
 
